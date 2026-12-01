@@ -1,0 +1,1 @@
+Ouvrir index.html après extraction. Pour GitHub Pages, publier index.html et le dossier photos à la racine. Version provisoire : ordre issu des horodatages ZIP ; identification et regroupement à valider.
